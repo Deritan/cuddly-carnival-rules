@@ -2,3 +2,4 @@ payload:
 - PROCESS-NAME,flow.exe
 - PROCESS-NAME,chrome.exe
 - PROCESS-NAME,zen.exe
+- PROCESS-NAME,Hydra.exe
