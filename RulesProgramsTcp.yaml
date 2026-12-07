@@ -4,3 +4,4 @@ payload:
 - PROCESS-NAME,zen.exe
 - PROCESS-NAME,Hydra.exe
 - PROCESS-NAME,hydra-installer.exe
+- PROCESS-NAME,Hydra Neo.exe
