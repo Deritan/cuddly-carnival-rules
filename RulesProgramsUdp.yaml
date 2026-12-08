@@ -27,3 +27,7 @@ payload:
 
   # === WWHF ===
 - PROCESS-NAME,We Were Here Tomorrow.exe
+
+  # === Marathon ===
+- AND,((PROCESS-NAME,Marathon.exe),(DOMAIN-KEYWORD,gravityshavings.net))
+- AND,((PROCESS-NAME,Marathon.exe),(DOMAIN-KEYWORD,deadorbit.net))
