@@ -6,3 +6,6 @@ payload:
 - PROCESS-NAME,hydra-installer.exe
 - PROCESS-NAME,Hydra Neo.exe
 - PROCESS-NAME,firefox.exe
+  # === Marathon ===
+- AND,((PROCESS-NAME,Marathon.exe),(DOMAIN-KEYWORD,gravityshavings.net))
+- AND,((PROCESS-NAME,Marathon.exe),(DOMAIN-KEYWORD,deadorbit.net))
