@@ -4,8 +4,8 @@ payload:
 - DOMAIN-SUFFIXredirect-aggregator.vercel.app
 - DOMAIN-SUFFIX,pathofexile.com
 # === DEEZER ===
-- DOMAIN-SUFFIX,deezer.com,PROXY
-- DOMAIN-SUFFIX,dzcdn.net,PROXY
+- DOMAIN-SUFFIX,deezer.com
+- DOMAIN-SUFFIX,dzcdn.net
 
 # энидеск и тд
 #- DOMAIN-SUFFIX,anydesk.com
