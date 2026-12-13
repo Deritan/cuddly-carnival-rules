@@ -1,10 +1,10 @@
 payload:
 - DOMAIN,2ip.io
-- DOMAIN,rabotaorange.softphone.pro
-- DOMAIN,redirect-aggregator.vercel.app
-- DOMAIN,pathofexile.com
-- DOMAIN,deezer.com
-- DOMAIN,dzcdn.net
+- DOMAIN-SUFFIX,rabotaorange.softphone.pro
+- DOMAIN-SUFFIXredirect-aggregator.vercel.app
+- DOMAIN-SUFFIX,pathofexile.com
+- DOMAIN-SUFFIX,deezer.com,PROXY
+- DOMAIN-SUFFIX,dzcdn.net,PROXY
 
 # энидеск и тд
 #- DOMAIN-SUFFIX,anydesk.com
