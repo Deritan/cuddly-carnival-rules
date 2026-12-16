@@ -4,7 +4,7 @@ payload:
 - DOMAIN-SUFFIXredirect-aggregator.vercel.app
 - DOMAIN-SUFFIX,pathofexile.com
 - DOMAIN-SUFFIX,deepseek.com
-- DOMAIN-SUFFIX,opentunnel.xyz
+#- DOMAIN-SUFFIX,opentunnel.xyz
 # === DEEZER ===
 - DOMAIN-SUFFIX,deezer.com
 - DOMAIN-SUFFIX,dzcdn.net
