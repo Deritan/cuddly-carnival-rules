@@ -3,6 +3,7 @@ payload:
 - DOMAIN-SUFFIX,rabotaorange.softphone.pro
 - DOMAIN-SUFFIXredirect-aggregator.vercel.app
 - DOMAIN-SUFFIX,pathofexile.com
+- DOMAIN-SUFFIX,deepseek.com
 # === DEEZER ===
 - DOMAIN-SUFFIX,deezer.com
 - DOMAIN-SUFFIX,dzcdn.net
