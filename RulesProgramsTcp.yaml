@@ -8,6 +8,7 @@ payload:
 - PROCESS-NAME,spotube.exe
 - PROCESS-NAME,monochromedesktop.exe
 - PROCESS-NAME,streamtube.exe
+- PROCESS-NAME,OpenCode.exe
   # === Marathon ===
 - AND,((PROCESS-NAME,Marathon.exe),(DOMAIN-KEYWORD,gravityshavings.net))
 - AND,((PROCESS-NAME,Marathon.exe),(DOMAIN-KEYWORD,deadorbit.net))
