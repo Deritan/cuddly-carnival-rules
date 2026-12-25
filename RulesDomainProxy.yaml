@@ -1,132 +1,102 @@
 payload:
-# === GOOGLE PLAY ===
-- DOMAIN-SUFFIX,xn--ngstr-lra8j.com
-- DOMAIN-SUFFIX,googlevideo.com
-- DOMAIN-SUFFIX,gvt1.com
-- DOMAIN-SUFFIX,gvt2.com
-- DOMAIN-SUFFIX,play.googleapis.com
-- DOMAIN-SUFFIX,roms.danielspringer.at
-- DOMAIN-KEYWORD,gemini
-- DOMAIN-KEYWORD,rutracker
-- DOMAIN-KEYWORD,gravityshavings.net
-- DOMAIN-KEYWORD,deadorbit.net
-- DOMAIN,hanime.tv
-- DOMAIN,satx.cloud
-- DOMAIN,github.com
-- DOMAIN,pornhub.com
-- DOMAIN,perplexity.ai
-- DOMAIN,suggest.perplexity.ai
-- DOMAIN-KEYWORD,perplexity
-- DOMAIN-SUFFIX,perplexity.ai
-- DOMAIN,canon-europe.com
-- DOMAIN,wixmp.com
-- DOMAIN,cloudflare.com
-- DOMAIN,mega.co.nz
-- DOMAIN,eden-emu.dev
-- DOMAIN,speedtest.net
-- DOMAIN,flagcdn.com
-- DOMAIN,countryflags.io
-- DOMAIN,gstatic.com
-- DOMAIN,doubleclick.net
-- DOMAIN,resizeclub.com
-- DOMAIN,patreonusercontent.com
-- DOMAIN,patreon.com
-- DOMAIN,greasyfork.org
-- DOMAIN,release-assets.githubusercontent.com
-- DOMAIN,statichdrezka.ac
-- DOMAIN,pages.dev
-- DOMAIN,teoxoy.com
-- DOMAIN,rutracker.cc
-- DOMAIN,cloudflare-dns.com
-- DOMAIN,website-files.com
-- DOMAIN,localizeapi.com
-- DOMAIN,vencord.dev
-- DOMAIN,vesktop.dev
-- DOMAIN,pnpm.io
-- DOMAIN,html5beta.com
-- DOMAIN,danielspringer.at
-- DOMAIN,qpsttool.com
-- DOMAIN,qcomdriver.com
-- DOMAIN,miwifi.com
-- DOMAIN,jsdelivr.net
-- DOMAIN,shields.io
-- DOMAIN,lsposed.org
-- DOMAIN,legcord.app
-- DOMAIN,betterdiscord.app
-- DOMAIN,wsimg.com
-- DOMAIN,twimg.com
-- DOMAIN,myorderbox.com
-- DOMAIN,rutracker.org
-- DOMAIN,iconify.design
-- DOMAIN,redketchup.io
-- DOMAIN,duckdns.org
-- DOMAIN,nebula.style
-- DOMAIN,anytype.io
-- DOMAIN,crosspointreader.com
-- DOMAIN,rsms.me
-- DOMAIN,thebyteseffect.com
-- DOMAIN,vector.im
-- DOMAIN,netgrid.host
-- DOMAIN,qwen.ai
-- DOMAIN,alibaba.com
-- DOMAIN-KEYWORD,gemini
-- DOMAIN-SUFFIX,gg
-- DOMAIN-KEYWORD,hcaptcha
-- DOMAIN,community-scripts.org
-- DOMAIN,ubuntu.com
-- DOMAIN-KEYWORD,limbuscompany
-- DOMAIN,cobalt.tools
-- DOMAIN,public-ubiservices.ubi.com
-- DOMAIN-KEYWORD,ubiservices
-- DOMAIN-KEYWORD,speedtest
-- DOMAIN-KEYWORD,store.ubi.com
-- DOMAIN-KEYWORD,cdn.ubi
-- DOMAIN-KEYWORD,forhonor
-- DOMAIN-SUFFIX,ubi.com
-- DOMAIN-SUFFIX,ubisoft.com
-- DOMAIN-SUFFIX,dev
-- DOMAIN-SUFFIX,ubisoft.com
-- DOMAIN-SUFFIX,amazonaws.com
-- DOMAIN-SUFFIX,cloudfront.net
-- DOMAIN-SUFFIX,3hentai.net
-- DOMAIN-SUFFIX,akuma.moe
-- DOMAIN-SUFFIX,hanime-cdn.com  
-- DOMAIN-SUFFIX,cdninstagram.com
-- DOMAIN-SUFFIX,instagr.am
-- DOMAIN-SUFFIX,instagram.com
-- DOMAIN-KEYWORD,instagram
-- DOMAIN-SUFFIX,4pda.to
-- DOMAIN-SUFFIX,phncdn.com
-- DOMAIN-SUFFIX,grok.com
-- DOMAIN-SUFFIX,x.com
-- DOMAIN-SUFFIX,twimg.com
-- DOMAIN-SUFFIX,wiresock.net
-- DOMAIN-SUFFIX,cssgradient.io
-- DOMAIN-SUFFIX,screencharm.com
-- DOMAIN-SUFFIX,docs.rw
-- DOMAIN-SUFFIX,hydrathemes.shop
-- DOMAIN-SUFFIX,losbroxas.org
-- DOMAIN-SUFFIX,helium.computer
-- DOMAIN-SUFFIX,xdaforums.com
-- DOMAIN-SUFFIX,github-store.org
-- DOMAIN-SUFFIX,izzysoft.de
-- DOMAIN-SUFFIX,cromite.org
-- DOMAIN-SUFFIX,walletbot.me
-- DOMAIN-SUFFIX,matrix.org
-- DOMAIN-SUFFIX,telegram.org
-- DOMAIN-SUFFIX,telegram.me
-- DOMAIN-SUFFIX,t.me
-- DOMAIN-KEYWORD,telegram
-- DOMAIN-KEYWORD,t.me
-- DOMAIN-SUFFIX,s.youtube.com
-# === DEEZER ===
+  # === GOOGLE PLAY & YOUTUBE HISTORY ===
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,play.googleapis.com
+  - DOMAIN-SUFFIX,s.youtube.com
 
-# === ONLINE CINEMA ===
-- DOMAIN-SUFFIX,liftw.ws
-- DOMAIN-SUFFIX,safing.io
-# === AURORA STORE ===
-- DOMAIN-SUFFIX,exodus-privacy.eu.org
-- DOMAIN-SUFFIX,techlore.tech
-- DOMAIN-SUFFIX,thincast.com
-- DOMAIN-SUFFIX,duck.ai
-- DOMAIN-SUFFIX,eu.services.home-connect.com
+  # === AI ===
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,duck.ai
+
+  # === SOCIAL & MEDIA ===
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,instagr.am
+  - DOMAIN-SUFFIX,x.com
+  - DOMAIN-SUFFIX,twimg.com
+  - DOMAIN-SUFFIX,patreon.com
+  - DOMAIN-SUFFIX,patreonusercontent.com
+  - DOMAIN-SUFFIX,statichdrezka.ac
+
+  # === ADULT ===
+  - DOMAIN-SUFFIX,pornhub.com
+  - DOMAIN-SUFFIX,phncdn.com
+  - DOMAIN-SUFFIX,hanime.tv
+  - DOMAIN-SUFFIX,hanime-cdn.com
+  - DOMAIN-SUFFIX,3hentai.net
+  - DOMAIN-SUFFIX,akuma.moe
+
+  # === DISCORD MODS & MESSENGERS ===
+  - DOMAIN-SUFFIX,vencord.dev
+  - DOMAIN-SUFFIX,vesktop.dev
+  - DOMAIN-SUFFIX,legcord.app
+  - DOMAIN-SUFFIX,betterdiscord.app
+  - DOMAIN-SUFFIX,matrix.org
+  - DOMAIN-SUFFIX,vector.im
+  - DOMAIN-SUFFIX,walletbot.me
+
+  # === GAMES & EMULATORS ===
+  - DOMAIN-SUFFIX,ubi.com
+  - DOMAIN-SUFFIX,ubisoft.com
+  - DOMAIN-KEYWORD,forhonor
+  - DOMAIN-KEYWORD,limbuscompany
+  - DOMAIN-SUFFIX,eden-emu.dev
+  - DOMAIN-SUFFIX,danielspringer.at
+  - DOMAIN-SUFFIX,hydrathemes.shop
+  - DOMAIN-SUFFIX,losbroxas.org
+
+  # === ANDROID, AURORA & PRIVACY ===
+  - DOMAIN-SUFFIX,exodus-privacy.eu.org
+  - DOMAIN-SUFFIX,techlore.tech
+  - DOMAIN-SUFFIX,lsposed.org
+  - DOMAIN-SUFFIX,xdaforums.com
+  - DOMAIN-SUFFIX,github-store.org
+  - DOMAIN-SUFFIX,izzysoft.de
+  - DOMAIN-SUFFIX,cromite.org
+  - DOMAIN-SUFFIX,4pda.to
+  - DOMAIN-SUFFIX,qpsttool.com
+  - DOMAIN-SUFFIX,qcomdriver.com
+
+  # === SOFTWARE, DEV & NETWORK ===
+  - DOMAIN-SUFFIX,docs.rw
+  - DOMAIN-SUFFIX,wiresock.net
+  - DOMAIN-SUFFIX,safing.io
+  - DOMAIN-SUFFIX,greasyfork.org
+  - DOMAIN-SUFFIX,community-scripts.org
+  - DOMAIN-SUFFIX,pnpm.io
+  - DOMAIN-SUFFIX,ubuntu.com
+  - DOMAIN-SUFFIX,helium.computer
+  - DOMAIN-SUFFIX,anytype.io
+  - DOMAIN-SUFFIX,cobalt.tools
+  - DOMAIN-SUFFIX,mega.co.nz
+  - DOMAIN-SUFFIX,pages.dev
+  - DOMAIN-SUFFIX,speedtest.net
+  - DOMAIN-KEYWORD,hcaptcha
+
+  # === VENDORS & SMART HOME ===
+  - DOMAIN-SUFFIX,canon-europe.com
+  - DOMAIN-SUFFIX,thincast.com
+  - DOMAIN-SUFFIX,eu.services.home-connect.com
+
+  # === MISC / PERSONAL (проверь, что из этого ещё нужно) ===
+  - DOMAIN-SUFFIX,gravityshavings.net
+  - DOMAIN-SUFFIX,deadorbit.net
+  - DOMAIN-SUFFIX,satx.cloud
+  - DOMAIN-SUFFIX,wixmp.com
+  - DOMAIN-SUFFIX,resizeclub.com
+  - DOMAIN-SUFFIX,teoxoy.com
+  - DOMAIN-SUFFIX,localizeapi.com
+  - DOMAIN-SUFFIX,html5beta.com
+  - DOMAIN-SUFFIX,myorderbox.com
+  - DOMAIN-SUFFIX,iconify.design
+  - DOMAIN-SUFFIX,redketchup.io
+  - DOMAIN-SUFFIX,nebula.style
+  - DOMAIN-SUFFIX,crosspointreader.com
+  - DOMAIN-SUFFIX,thebyteseffect.com
+  - DOMAIN-SUFFIX,netgrid.host
+  - DOMAIN-SUFFIX,cssgradient.io
+  - DOMAIN-SUFFIX,screencharm.com
