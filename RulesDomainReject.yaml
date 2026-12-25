@@ -1,1 +1,9 @@
 payload:
+  # === BLOCKED DOMAINS ===
+  - DOMAIN-SUFFIX,flashmedia.website
+
+  # === BAN IPV6 CHECKS ===
+  - DOMAIN,ipv6.msftncsi.com
+  - DOMAIN,ipv6.msftconnecttest.com
+  - DOMAIN,ipv6check-http.steamserver.net
+  - DOMAIN-KEYWORD,ipv6check
