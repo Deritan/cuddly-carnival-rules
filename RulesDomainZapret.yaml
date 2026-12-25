@@ -1,6 +1,13 @@
 payload:
-- DOMAIN-KEYWORD,youtube
-- DOMAIN-KEYWORD,googleapis
-- DOMAIN-KEYWORD,googlevideo
-- DOMAIN-KEYWORD,yt3.ggpht
-- DOMAIN-KEYWORD,i.ytimg
+  # === RUTRACKER ===
+  - DOMAIN-SUFFIX,rutracker.org
+  - DOMAIN-SUFFIX,rutracker.net
+  - DOMAIN-SUFFIX,rutracker.cc
+  - DOMAIN-KEYWORD,rutracker
+
+  # === GITHUB ===
+  - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,githubusercontent.com
+
+  # === ONLINE CINEMA ===
+  - DOMAIN-SUFFIX,liftw.ws
