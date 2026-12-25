@@ -1,20 +1,19 @@
 payload:
-- DOMAIN,2ip.io
-- DOMAIN-SUFFIX,rabotaorange.softphone.pro
-- DOMAIN-SUFFIXredirect-aggregator.vercel.app
-- DOMAIN-SUFFIX,pathofexile.com
-- DOMAIN-SUFFIX,deepseek.com
-#- DOMAIN-SUFFIX,opentunnel.xyz
-# === DEEZER ===
-- DOMAIN-SUFFIX,deezer.com
-- DOMAIN-SUFFIX,dzcdn.net
-
-# энидеск и тд
-#- DOMAIN-SUFFIX,anydesk.com
-#- DOMAIN-SUFFIX,net.anydesk.com
-#- DOMAIN-SUFFIX,ammyy.com
-#- DOMAIN-SUFFIX,teamviewer.com
-#- DOMAIN-SUFFIX,rustdesk.com
-#- DST-PORT,6568
-#- DST-PORT,5938
-
+  - DOMAIN,2ip.io
+  - DOMAIN-SUFFIX,rabotaorange.softphone.pro
+  - DOMAIN-SUFFIXredirect-aggregator.vercel.app
+  - DOMAIN-SUFFIX,pathofexile.com
+  - DOMAIN-SUFFIX,deepseek.com
+  - DOMAIN-SUFFIX,opentunnel.xyz
+  # === DEEZER ===
+  - DOMAIN-SUFFIX,deezer.com
+  - DOMAIN-SUFFIX,dzcdn.net
+  # === SERVISES ===
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN,mtalk.google.com
+  - DOMAIN,c.pki.goog
+  - DOMAIN,safebrowsing.googleapis.com
+  - DOMAIN,firefox-portal-detection.com
+  - DOMAIN-SUFFIX,mozilla.org
+  - DOMAIN-SUFFIX,mozilla.com
+  - DOMAIN-SUFFIX,github.io
