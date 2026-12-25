@@ -9,6 +9,7 @@ payload:
   # === DEEZER ===
   - DOMAIN-SUFFIX,deezer.com
   - DOMAIN-SUFFIX,dzcdn.net
+  - DOMAIN-SUFFIX,monochrome.st
 
   # === GOOGLE & MOZILLA SERVICES (exclude from refilter_ipsum) ===
   - DOMAIN-SUFFIX,gstatic.com
